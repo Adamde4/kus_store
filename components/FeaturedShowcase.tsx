@@ -2,7 +2,7 @@
 
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import ProductPhoto from './ProductPhoto';
+import DeviceArt from './DeviceArt';
 
 const SPECS = [
   { label: '48MP Fusion Camera', desc: 'Деталізація навіть у складному освітленні.' },
@@ -20,7 +20,7 @@ export default function FeaturedShowcase() {
     <section ref={ref} className="relative py-24 md:py-32 bg-kus-graphite overflow-hidden">
       <div className="container-kus grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <motion.div style={{ rotate, scale }} className="relative aspect-square order-2 md:order-1">
-          <ProductPhoto art={{ kind: 'phone', tone: 'titanium' }} className="bite-corner" accent />
+          <DeviceArt art={{ kind: 'phone', tone: 'titanium' }} className="bite-corner" accent />
         </motion.div>
 
         <div className="order-1 md:order-2 space-y-10">

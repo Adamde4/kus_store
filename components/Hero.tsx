@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import Link from 'next/link';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import ProductPhoto from './ProductPhoto';
+import DeviceArt from './DeviceArt';
 
 export default function Hero() {
   const ref = useRef<HTMLDivElement>(null);
@@ -72,12 +72,12 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        <div className="order-1 lg:order-2 relative aspect-square lg:aspect-[4/5]">
+        <div className="order-1 lg:order-2 relative aspect-square lg:aspect-[4/5] max-h-[420px] sm:max-h-[480px] lg:max-h-[640px] mx-auto">
           <motion.div
             style={{ y, scale, rotate, opacity }}
             className="absolute inset-0 animate-float-slow"
           >
-            <ProductPhoto art={{ kind: 'phone', tone: 'titanium' }} className="bite-corner" accent />
+            <DeviceArt art={{ kind: 'phone', tone: 'titanium' }} className="bite-corner" accent />
           </motion.div>
           <div className="absolute -inset-x-10 -bottom-10 h-32 bg-gradient-to-t from-kus-black to-transparent pointer-events-none" />
         </div>
