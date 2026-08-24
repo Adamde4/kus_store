@@ -72,7 +72,7 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        <div className="order-1 lg:order-2 relative aspect-square lg:aspect-[4/5] max-h-[420px] sm:max-h-[480px] lg:max-h-[640px] mx-auto">
+        <div className="order-1 lg:order-2 relative aspect-square lg:aspect-[4/5] max-h-[420px] sm:max-h-[480px] lg:max-h-[640px] w-full">
           <motion.div
             style={{ y, scale, rotate, opacity }}
             className="absolute inset-0 animate-float-slow"
